@@ -10,14 +10,27 @@
 
 在某次迭代时![P49L6+0]，这时![P49L6-1]
 
-[P49L6-1]: https://latex.codecogs.com/gif.latex?\nabla&space;f\left({{x_{t-1}}}\right)=-2
+[P49L6-1]: https://latex.codecogs.com/gif.latex?\nabla{f}\left(x_{t-1}\right)=-2
 
 ### 改为
 
-在某次迭代时![P49L6+0]，这时![P49L6-1]
+在某次迭代时![P49L6+0]，这时![P49L6+1]
 
 [P49L6+0]: https://latex.codecogs.com/gif.latex?{x_{t-1}}=1
-[P49L6-1]: https://latex.codecogs.com/gif.latex?\nabla&space;f\left({{x_{t-1}}}\right)=2
+[P49L6+1]: https://latex.codecogs.com/gif.latex?\nabla{f}\left(x_{t-1}\right)=2
+
+## 第49页第7行
+
+在![P49L7+0]次迭代时，![P49L7-1]
+
+[P49L7-1]: https://latex.codecogs.com/gif.latex?\nabla{f}\left(x_t\right)=2
+
+### 改为
+
+在![P49L7+0]次迭代时，![P49L7+1]
+
+[P49L7+0]: https://latex.codecogs.com/gif.latex?t&plus;1
+[P49L7+1]: https://latex.codecogs.com/gif.latex?\nabla{f}\left(x_t\right)=-2
 
 ## 第62页第13行
 
