@@ -91,3 +91,31 @@
 ### 改为
 
 因为这个神经网络中
+
+## 第144页第7行
+
+其中，![P144L7+2]的大小为![P144L7-0]，![P144L7+2]的大小为![P144L7+1]，
+
+### 改为
+
+其中，![P144L7+0]的大小为![P144L7+1]，![P144L7+2]的大小为![P144L7+3]，
+
+[P144L7-0]: https://latex.codecogs.com/gif.latex?\left(s_x,4s_h\right)
+[P144L7+0]: https://latex.codecogs.com/gif.latex?W_{hh}
+[P144L7+1]: https://latex.codecogs.com/gif.latex?\left(s_h,3s_h\right)
+[P144L7+2]: https://latex.codecogs.com/gif.latex?W_{ih}
+[P144L7+3]: https://latex.codecogs.com/gif.latex?\left(s_x,3s_h\right)
+
+## 第150页代码清单9-6
+
+```
+    test_preds = preds[-test_seq_len]
+    test_labels = labels[-test_seq_len]
+```
+
+### 改为
+
+```
+    test_preds = preds[-test_seq_len+1:]
+    test_labels = labels[-test_seq_len+1:]
+```
