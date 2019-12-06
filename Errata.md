@@ -32,6 +32,18 @@
 [P49L7+0]: https://latex.codecogs.com/gif.latex?t&plus;1
 [P49L7+1]: https://latex.codecogs.com/gif.latex?\nabla{f}\left(x_t\right)=-2
 
+## 第61页第1行
+
+![P61L1-0]
+
+[P61L1-0]: https://latex.codecogs.com/gif.latex?X\left[:\right]i,=
+
+### 改为
+
+![P61L1+0]
+
+[P61L1+0]: https://latex.codecogs.com/gif.latex?X\left[:,i\right]=
+
 ## 第62页第13行
 
 ![P64L13-0]
@@ -48,13 +60,25 @@
 
 ![P64L23-0]
 
-[P64L23-0]: https://latex.codecogs.com/gif.latex?=\frac{1}{n}\left({-2{X^{\textrm{T}}}\cdot&space;Y&plus;{X^{\textrm{T}}}\cdot\left({X\cdot&space;W}\right)}\right)
+[P64L23-0]: https://latex.codecogs.com/gif.latex?=\frac{1}{n}\left({-2{X^{\textrm{T}}}\cdot{Y}&plus;{X^{\textrm{T}}}\cdot\left({X\cdot&space;W}\right)}\right)
 
 ### 改为
 
 ![P64L23+0]
 
-[P64L23+0]: https://latex.codecogs.com/gif.latex?=\frac{1}{n}\left({-2{X^{\textrm{T}}}\cdot&space;Y&plus;2{X^{\textrm{T}}}\cdot\left({X\cdot&space;W}\right)}\right)
+[P64L23+0]: https://latex.codecogs.com/gif.latex?=\frac{1}{n}\left({-2{X^{\textrm{T}}}\cdot{Y}&plus;2{X^{\textrm{T}}}\cdot\left({X\cdot&space;W}\right)}\right)
+
+## 第83页第6行
+
+![P83L6-0]
+
+[P83L6-0]: https://latex.codecogs.com/gif.latex?p\left[0]&plus;p\left[1]&plus;\cdots&plus;p\left[c-1]=0
+
+### 改为
+
+![P83L6+0]
+
+[P83L6+0]: https://latex.codecogs.com/gif.latex?p\left[0]&plus;p\left[1]&plus;\cdots&plus;p\left[c-1]=1
 
 ## 第89页代码清单6-8
 
@@ -116,6 +140,6 @@
 ### 改为
 
 ```
-    test_preds = preds[-test_seq_len+1:]
-    test_labels = labels[-test_seq_len+1:]
+    test_preds = preds[train_seq_len:]
+    test_labels = labels[train_seq_len:]
 ```
